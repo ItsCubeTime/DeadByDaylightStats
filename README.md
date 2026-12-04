@@ -8,6 +8,9 @@ As of writing, contains screenshots of all survivors in the main menu with a rul
 ## Step-by-step guide to update the chart
 
 ### Taking the screenshots
+
+Ensure your monitor is running in 1080p with the game in fullscreen, borderless.
+
 When taking new screenshots, rightclick the [ruler](https://github.com/andrijac/ruler) and enable vertical, then place the ruler against the top of the play button.
 
 If the camera or survivor position of the start menu screen changes in the future, all screenshots would have to be retaken so they compare well to each other.
