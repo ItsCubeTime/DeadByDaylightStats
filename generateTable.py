@@ -1,4 +1,4 @@
-import pathlib
+import pathlib,datetime
 
 class Character():
     def __init__(self,name:str,heightInPx:int):
@@ -6,7 +6,7 @@ class Character():
     def __lt__(a,b):return a.heightInPx<b.heightInPx
 characters:list[Character]=[]
 title="Main menu pixel height of all survivors"
-description="Measured using on screen ruler from https://github.com/andrijac/ruler with the program running in 1080p on 12/4/2026 (MM/DD/YYYY) Win11. You can find screenshots showing each character height, the generator that produced this image & more on github.com/ItsCubeTime/DeadByDaylightStats"
+description="Measured using on screen ruler from https://github.com/andrijac/ruler with the program running in 1080p on "+datetime.datetime.now().strftime("%m/%d/%Y")+" (MM/DD/YYYY) Win11. You can find screenshots showing each character height, the generator that produced this image & more on github.com/ItsCubeTime/DeadByDaylightStats"
 statTableStr='<style>#descriptor1,#descriptor2{overflow-wrap: break-word;position:absolute;}body{padding:0;margin:0;}*{color:white;}.description{color:gray;}.el{padding-inline:2px;border-bottom-width:1px;border-right-width: 1px;}div{border-style:solid;border-color:white;border-width:0;}</style><div style="padding:0;margin:0;background-image:url(https://i.imgur.com/6QGFqt6.jpeg);padding:30px;width:fit-content;"><div style="box-shadow: 0 0 15px 15px rgba(0, 0, 0, 0.9), inset 0 0 135px 135px rgba(255, 0, 0, 0.04);background-color:rgba(0, 0, 0, 0.9);position:relative;"><div id="descriptor1"><h>'+title+'</h></div><div id="gridOffset"></div><div style="border-top-width: 1px;border-left-width: 1px;max-height:360px;width:fit-content;display:flex;flex-direction:column;flex-wrap:wrap;">'
 for file in (pathlib.Path(__file__).parent/'screenshots').glob('*'):
     try:
