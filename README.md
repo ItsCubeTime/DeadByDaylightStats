@@ -1,5 +1,8 @@
 # DeadByDaylightStats
 As of writing, contains screenshots of all survivors in the main menu with a ruler on top, measuring the respective survivor's height in pixels as well as a python script that generates a chart from said screenshot files
+
+![chart](https://raw.githubusercontent.com/ItsCubeTime/DeadByDaylightStats/refs/heads/main/heightChart.png)
+
 # Updates are welcome (when this gets outdated)!
 
 ## Step-by-step guide to update the chart
