@@ -19,5 +19,5 @@ Once you've taken the screenshots, put them inside a subdirectory `screenshots` 
 1. Create an account here on github
 2. Go to https://github.com/ItsCubeTime/DeadByDaylightStats/fork > > Click on `Create  fork`
 3. Click on the big `+` button next to the green one > Click on `Upload Files` > Drag & drop your additions or changes. For screenshots, you need to drag an entire folder named `screenshots` containing your added files. Before doing this however, remove files from your local `screenshots` folder that are not already present remotely.
-4. Go to https://github.com/ItsCubeTime/DeadByDaylightStats/pulls > Click on `New Pull Request` > Click on the rightmost text saying `compare: main` and select the other option in your dropdown.
+4. Go to https://github.com/ItsCubeTime/DeadByDaylightStats/pulls > Click on `New Pull Request` > Click on the rightmost text saying `compare: main` and select the other option in your dropdown > Create pull request.
    
