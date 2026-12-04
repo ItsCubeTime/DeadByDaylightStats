@@ -10,7 +10,7 @@ When taking new screenshots, rightclick the [ruler](https://github.com/andrijac/
 If the camera or survivor position of the start menu screen changes in the future, all screenshots would have to be retaken so they compare well to each other.
 
 ### Generating the chart
-Once you've taken the screenshots, put them inside a subdirectory `screenshots` named something like `Dwight Example Name 123px`, make sure you have python from https://from python.org installed & run the `.py` file. Then open the generated `heightChart.html` file, take a screenshot of the produced chart & save it next to the `.py` file renamed to `heightChart.png`.
+Once you've taken the screenshots, put them inside a subdirectory `screenshots` named something like `Dwight Example Name 123px`, make sure you have python from https://python.org installed & run the `.py` file. Then open the generated `heightChart.html` file, take a screenshot of the produced chart & save it next to the `.py` file renamed to `heightChart.png`.
 
 ### How to submit your updates
 1. Create an account here on github
