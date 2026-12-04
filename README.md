@@ -3,6 +3,8 @@ As of writing, contains screenshots of all survivors in the main menu with a rul
 
 ![chart](https://raw.githubusercontent.com/ItsCubeTime/DeadByDaylightStats/refs/heads/main/heightChart.png)
 
+You can also view the html version allowing in-browesr text search at https://htmlpreview.github.io/?https://raw.githubusercontent.com/ItsCubeTime/DeadByDaylightStats/refs/heads/main/heightChart.html
+
 # Updates are welcome (when this gets outdated)!
 
 ## Step-by-step guide to update the chart
