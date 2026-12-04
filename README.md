@@ -11,7 +11,7 @@ As of writing, contains screenshots of all survivors in the main menu with a rul
 
 Ensure your monitor is running in 1080p with the game in fullscreen, borderless.
 
-When taking new screenshots, rightclick the [ruler](https://github.com/andrijac/ruler) and enable vertical, then place the ruler against the top of the play button.
+When taking new screenshots, rightclick the [ruler](https://github.com/andrijac/ruler) and enable vertical, then place the bottom of the ruler against the top of the play button & the top of the ruler against the top of the character (including accessories/hats). Some inprecision is to be expected as the character moves around a bit, but try to adjust the top part of the ruler to the highest point when the character is not leaning *all too much*.
 
 If the camera or survivor position of the start menu screen changes in the future, all screenshots would have to be retaken so they compare well to each other.
 
